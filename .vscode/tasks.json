@@ -1,0 +1,35 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run MLP Training",
+			"type": "shell",
+			"command": ".venv/Scripts/python.exe",
+			"args": [
+				"projet_deep_learning/partie1_mlp/mlp_train_eval.py"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run CNN Training",
+			"type": "shell",
+			"command": ".venv/Scripts/python.exe",
+			"args": [
+				"projet_deep_learning/partie2_cnn/cnn_train_eval.py"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run RNN Training",
+			"type": "shell",
+			"command": ".venv/Scripts/python.exe",
+			"args": [
+				"projet_deep_learning/partie3_rnn/rnn_train_eval.py"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
